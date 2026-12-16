@@ -12,8 +12,8 @@ labels:
 
 options:
 - version: '9.5'
-  tag: '9.5.7'
-  digest: sha256:e34ecf8da9b5d858cbdff21a9049b4f21ee99e1039933b20c4fbdf8b500eabf5
+  tag: '9.5.8'
+  digest: sha256:f45d3b37e6547e0f18778622958ca1b153f4435243009a68310d4fa9d6835f77
   default: true
 
 endpoints:
